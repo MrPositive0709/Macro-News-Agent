@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+venv/
+.vscode/
+cron_log.txt
+/Users/tpositive/Users/tpositive/
